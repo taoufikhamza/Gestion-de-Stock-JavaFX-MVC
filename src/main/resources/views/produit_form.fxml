@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.stockmaster.controllers.ProduitFormController" style="-fx-padding: 20; -fx-background-color: #eceff1;">
+    
+    <Label text="Formulaire Produit" styleClass="header-label"/>
+    
+    <GridPane hgap="10" vgap="10" style="-fx-background-color: #eceff1;">
+        <Label text="Nom:" GridPane.columnIndex="0" GridPane.rowIndex="0" style="-fx-text-fill: #263238; -fx-font-weight: bold;"/>
+        <TextField fx:id="nomField" GridPane.columnIndex="1" GridPane.rowIndex="0" style="-fx-text-fill: #263238; -fx-background-color: white;"/>
+        
+        <Label text="Prix:" GridPane.columnIndex="0" GridPane.rowIndex="1" style="-fx-text-fill: #263238; -fx-font-weight: bold;"/>
+        <TextField fx:id="prixField" GridPane.columnIndex="1" GridPane.rowIndex="1" style="-fx-text-fill: #263238; -fx-background-color: white;"/>
+        
+        <Label text="Quantité:" GridPane.columnIndex="0" GridPane.rowIndex="2" style="-fx-text-fill: #263238; -fx-font-weight: bold;"/>
+        <TextField fx:id="quantiteField" GridPane.columnIndex="1" GridPane.rowIndex="2" style="-fx-text-fill: #263238; -fx-background-color: white;"/>
+        
+        <Label text="Description:" GridPane.columnIndex="0" GridPane.rowIndex="3" style="-fx-text-fill: #263238; -fx-font-weight: bold;"/>
+        <TextArea fx:id="descriptionArea" prefRowCount="3" GridPane.columnIndex="1" GridPane.rowIndex="3" style="-fx-text-fill: #263238; -fx-background-color: white;"/>
+        
+        <Label text="Fournisseur:" GridPane.columnIndex="0" GridPane.rowIndex="4" style="-fx-text-fill: #263238; -fx-font-weight: bold;"/>
+        <ComboBox fx:id="fournisseurCombo" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="4" style="-fx-text-fill: #263238; -fx-background-color: white;"/>
+        
+        <Label text="Catégorie:" GridPane.columnIndex="0" GridPane.rowIndex="5" style="-fx-text-fill: #263238; -fx-font-weight: bold;"/>
+        <ComboBox fx:id="categorieCombo" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="5" style="-fx-text-fill: #263238; -fx-background-color: white;"/>
+        
+        <Label text="Type:" GridPane.columnIndex="0" GridPane.rowIndex="6" style="-fx-text-fill: #263238; -fx-font-weight: bold;"/>
+        <ComboBox fx:id="typeCombo" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="6" style="-fx-text-fill: #263238; -fx-background-color: white;"/>
+        
+        <Label fx:id="dynamicLabel" text="Spécifique:" GridPane.columnIndex="0" GridPane.rowIndex="7" style="-fx-text-fill: #263238; -fx-font-weight: bold;"/>
+        <StackPane GridPane.columnIndex="1" GridPane.rowIndex="7">
+            <TextField fx:id="dynamicField" style="-fx-text-fill: #263238; -fx-background-color: white;"/>
+            <DatePicker fx:id="datePeremptionPicker" maxWidth="Infinity" visible="false" managed="false"/>
+        </StackPane>
+        
+    </GridPane>
+    
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Annuler" onAction="#handleCancel" style="-fx-background-color: transparent; -fx-text-fill: #546e7a; -fx-border-color: #546e7a; -fx-border-width: 1; -fx-border-radius: 4; -fx-padding: 8 20;"/>
+        <Button text="Enregistrer" onAction="#handleSave" styleClass="action-button"/>
+    </HBox>
+    
+</VBox>
+

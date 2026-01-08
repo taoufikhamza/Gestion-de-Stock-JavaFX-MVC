@@ -1,0 +1,476 @@
+* {
+    -fx-primary-color: #0277bd;
+    -fx-secondary-color: #ffb300;
+    -fx-surface-color: #ffffff;
+    -fx-text-color: #263238;
+    -fx-font-family: 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.root {
+    -fx-background-color: #eceff1;
+    -fx-font-size: 14px;
+    -fx-text-fill: #263238;
+
+    /* Standard CSS Compliance */
+    background-color: #eceff1;
+    font-size: 14px;
+    color: #263238;
+}
+
+/* Headers */
+.header-label {
+    -fx-text-fill: #0277bd;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 20 0;
+
+    /* Standard CSS Compliance */
+    color: #0277bd;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 0 0 20px 0;
+}
+
+/* Header label on dark background */
+.header-label.dark-bg {
+    -fx-text-fill: #ffffff;
+    color: #ffffff;
+}
+
+.sub-header-label {
+    -fx-text-fill: #546e7a;
+    /* Blue Grey */
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+
+    /* Standard CSS Compliance */
+    color: #546e7a;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Sub-header on dark background */
+.sub-header-label.dark-bg {
+    -fx-text-fill: #ffffff;
+    color: #ffffff;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #0277bd;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 10, 0, 2, 0);
+
+    /* Standard CSS Compliance */
+    background-color: #0277bd;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+    border: none;
+    border-width: 0;
+}
+
+/* Sidebar Title */
+.sidebar .label {
+    -fx-text-fill: #ffffff;
+    color: #ffffff;
+}
+
+/* Sidebar Buttons */
+.sidebar .button {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255, 255, 255, 0.8);
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+    -fx-border-width: 0;
+    -fx-padding: 12 20;
+    -fx-background-radius: 0 30 30 0;
+
+    /* Standard CSS Compliance */
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.8);
+    border: none;
+    cursor: pointer;
+    padding: 12px 20px;
+    border-radius: 0 30px 30px 0;
+    font-size: 14px;
+}
+
+.sidebar .button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-text-fill: white;
+
+    /* Standard CSS Compliance */
+    background-color: rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+.menu-button-active {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-text-fill: white;
+    -fx-border-color: #ffb300;
+    -fx-border-width: 0 0 0 4;
+    -fx-font-weight: bold;
+
+    /* Standard CSS Compliance */
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border-color: #ffb300;
+    border-width: 0 0 0 4px;
+    border-style: solid;
+    font-weight: bold;
+}
+
+/* Action Buttons (General) */
+.action-button {
+    -fx-background-color: #ffb300;
+    -fx-text-fill: #263238;
+    -fx-background-radius: 4;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 3, 0, 0, 1);
+    -fx-cursor: hand;
+
+    /* Standard CSS Compliance */
+    background-color: #ffb300;
+    color: #263238;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.action-button:hover {
+    -fx-background-color: derive(#ffb300, 10%);
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 5, 0, 0, 2);
+
+    /* Standard CSS Compliance */
+    background-color: #ffca28;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.button-success {
+    -fx-background-color: #2e7d32;
+    /* Green 800 */
+    -fx-text-fill: white;
+    -fx-background-radius: 4;
+
+    /* Standard CSS Compliance */
+    background-color: #2e7d32;
+    color: white;
+    border-radius: 4px;
+}
+
+.button-success:hover {
+    -fx-background-color: #388e3c;
+
+    /* Standard CSS Compliance */
+    background-color: #388e3c;
+}
+
+.button-danger {
+    -fx-background-color: #c62828;
+    /* Red 800 */
+    -fx-text-fill: white;
+    -fx-background-radius: 4;
+
+    /* Standard CSS Compliance */
+    background-color: #c62828;
+    color: white;
+    border-radius: 4px;
+}
+
+.button-danger:hover {
+    -fx-background-color: #d32f2f;
+
+    /* Standard CSS Compliance */
+    background-color: #d32f2f;
+}
+
+/* Cards */
+.card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 4;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.1), 5, 0, 0, 1);
+    -fx-padding: 20;
+
+    /* Standard CSS Compliance */
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+/* Text Fields in Content */
+.text-field {
+    -fx-background-color: #f5f5f5;
+    -fx-text-fill: #263238;
+    -fx-background-radius: 4;
+    -fx-border-color: #cfd8dc;
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+
+    /* Standard CSS Compliance */
+    background-color: #f5f5f5;
+    color: #263238;
+    border: 1px solid #cfd8dc;
+    border-radius: 4px;
+    border-width: 1px;
+    padding: 5px;
+}
+
+.text-field:focused {
+    -fx-border-color: #0277bd;
+    -fx-background-color: white;
+
+    /* Standard CSS Compliance */
+    border-color: #0277bd;
+    background-color: white;
+    border-style: solid;
+}
+
+/* Table View */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-table-cell-border-color: #eceff1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.05), 5, 0, 0, 1);
+
+    /* Standard CSS Compliance */
+    background-color: #ffffff;
+    border: none;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+}
+
+.table-cell {
+    -fx-text-fill: #263238;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f5f5f5;
+    -fx-border-color: transparent transparent #cfd8dc transparent;
+    -fx-border-width: 0 0 1 0;
+
+    /* Standard CSS Compliance */
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #cfd8dc;
+    border-width: 0 0 1px 0;
+    border-color: transparent transparent #cfd8dc transparent;
+    border-style: solid;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #546e7a;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+
+    /* Standard CSS Compliance */
+    font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent transparent #eceff1 transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-cell-size: 40;
+
+    /* Standard CSS Compliance */
+    background-color: #ffffff;
+    border-bottom: 1px solid #eceff1;
+    border-width: 0 0 1px 0;
+    border-color: transparent transparent #eceff1 transparent;
+    border-style: solid;
+    height: 40px;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: #546e7a;
+    -fx-font-size: 16px;
+
+    /* Standard CSS Compliance */
+    color: #546e7a;
+    font-size: 16px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #fafafa;
+
+    /* Standard CSS Compliance */
+    background-color: #fafafa;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #e1f5fe;
+    /* Light Blue 50 */
+
+    /* Standard CSS Compliance */
+    background-color: #e1f5fe;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #b3e5fc;
+    /* Light Blue 100 */
+    -fx-text-fill: #263238;
+
+    /* Standard CSS Compliance */
+    background-color: #b3e5fc;
+    color: #263238;
+}
+
+/* Dialogs */
+.dialog-pane {
+    -fx-background-color: #ffffff;
+
+    /* Standard CSS Compliance */
+    background-color: #ffffff;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #0277bd;
+    -fx-padding: 15;
+
+    /* Standard CSS Compliance */
+    background-color: #0277bd;
+    padding: 15px;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+
+    /* Standard CSS Compliance */
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Stat Numbers */
+.stat-number {
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0277bd;
+
+    /* Standard CSS Compliance */
+    font-size: 42px;
+    font-weight: bold;
+    color: #0277bd;
+}
+
+/* Labels - ensure visibility */
+.label {
+    -fx-text-fill: #263238;
+    color: #263238;
+}
+
+/* Labels on dark backgrounds */
+.label.dark-bg {
+    -fx-text-fill: #ffffff;
+    color: #ffffff;
+}
+
+/* Buttons - ensure text is visible */
+.button {
+    -fx-text-fill: #263238;
+    color: #263238;
+}
+
+.button.dark-bg {
+    -fx-text-fill: #ffffff;
+    color: #ffffff;
+}
+
+/* Ensure all text fields have visible text */
+.text-field {
+    -fx-text-fill: #263238 !important;
+    -fx-background-color: white;
+    color: #263238;
+}
+
+.text-field .text {
+    -fx-fill: #263238 !important;
+}
+
+.text-area {
+    -fx-text-fill: #263238 !important;
+    -fx-background-color: white;
+    color: #263238;
+}
+
+.text-area .text {
+    -fx-fill: #263238 !important;
+}
+
+/* ComboBox text visibility */
+.combo-box {
+    -fx-text-fill: #263238 !important;
+    -fx-background-color: white;
+    color: #263238;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #263238 !important;
+    -fx-background-color: white;
+    color: #263238;
+}
+
+.combo-box .list-cell:selected {
+    -fx-text-fill: #263238 !important;
+    -fx-background-color: #e1f5fe;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: white;
+
+    /* Standard CSS Compliance */
+    background-color: white;
+}
+
+/* Tab text visibility */
+/* TabPane Styling - Robust Visibility */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: transparent;
+
+    /* Standard CSS Compliance */
+    background-color: transparent;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #e0e0e0;
+    -fx-background-radius: 4 4 0 0;
+    -fx-border-color: transparent;
+    -fx-padding: 10 20;
+
+    /* Standard CSS Compliance */
+    background-color: #e0e0e0;
+    border-radius: 4px 4px 0 0;
+    padding: 10px 20px;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #0277bd;
+    -fx-border-width: 0 0 2 0;
+
+    /* Standard CSS Compliance */
+    background-color: #ffffff;
+    border-color: #0277bd;
+    border-width: 0 0 2px 0;
+    border-style: solid;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #546e7a;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+
+    /* Standard CSS Compliance */
+    color: #546e7a;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #0277bd;
+
+    /* Standard CSS Compliance */
+    color: #0277bd;
+}

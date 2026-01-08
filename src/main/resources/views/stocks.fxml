@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<VBox spacing="30" alignment="TOP_CENTER" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.stockmaster.controllers.StockController" style="-fx-padding: 50;">
+    
+    <Label text="Gestion des Stocks" styleClass="header-label"/>
+    
+    <VBox spacing="10" maxWidth="400" styleClass="card">
+        <Label text="Sélectionner Produit" styleClass="sub-header-label" style="-fx-text-fill: #bb86fc;"/>
+        <ComboBox fx:id="produitCombo" maxWidth="Infinity" style="-fx-text-fill: #263238;"/>
+        <Label fx:id="currentStockLabel" text="Stock actuel: -" style="-fx-text-fill: #546e7a;"/>
+    </VBox>
+    
+     <VBox spacing="10" maxWidth="400" styleClass="card">
+         <Label text="Mise à jour" styleClass="sub-header-label"/>
+         <TextField fx:id="quantiteField" promptText="Quantité..." style="-fx-text-fill: #263238;"/>
+         
+         <HBox spacing="20" alignment="CENTER">
+             <Button text="Entrée de Stock" onAction="#handleEntree" styleClass="button-success">
+                  <graphic>
+                    <FontIcon iconLiteral="fas-arrow-down" iconColor="white"/>
+                </graphic>
+             </Button>
+             <Button text="Sortie de Stock" onAction="#handleSortie" styleClass="button-danger">
+                 <graphic>
+                    <FontIcon iconLiteral="fas-arrow-up" iconColor="white"/>
+                </graphic>
+             </Button>
+         </HBox>
+    </VBox>
+
+</VBox>
+

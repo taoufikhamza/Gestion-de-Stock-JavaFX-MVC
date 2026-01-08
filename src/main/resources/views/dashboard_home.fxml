@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.stockmaster.controllers.DashboardController" spacing="30" style="-fx-padding: 40;">
+    <Label text="Tableau de Bord" styleClass="header-label"/>
+    
+    <HBox spacing="20">
+        <!-- Card 1 -->
+        <VBox styleClass="card" HBox.hgrow="ALWAYS" alignment="CENTER_LEFT">
+            <Label text="Total Produits" styleClass="sub-header-label" style="-fx-text-fill: #0277bd;"/>
+            <Label fx:id="totalProduitsLabel" text="0" styleClass="stat-number"/>
+        </VBox>
+        
+        <!-- Card 2 -->
+        <VBox styleClass="card" HBox.hgrow="ALWAYS" alignment="CENTER_LEFT">
+            <Label text="Fournisseurs" styleClass="sub-header-label" style="-fx-text-fill: #ffb300;"/>
+            <Label fx:id="totalFournisseursLabel" text="0" styleClass="stat-number"/>
+        </VBox>
+        
+        <!-- Card 3 -->
+        <VBox styleClass="card" HBox.hgrow="ALWAYS" alignment="CENTER_LEFT">
+            <Label text="Stock Faible" styleClass="sub-header-label" style="-fx-text-fill: #c62828;"/>
+            <Label fx:id="stockFaibleLabel" text="0" styleClass="stat-number"/>
+        </VBox>
+    </HBox>
+    
+    <VBox styleClass="card" VBox.vgrow="ALWAYS">
+            <Label text="Bienvenue sur StockMaster" styleClass="sub-header-label"/>
+            <Label text="Sélectionnez une option dans le menu pour commencer." style="-fx-text-fill: #546e7a; -fx-padding: 10 0 0 0;"/>
+    </VBox>
+</VBox>
+
